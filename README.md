@@ -151,13 +151,24 @@ git push
 Команды терминала (Linux / SSH)
 
 ```bash
-ssh-keygen -t
-mkdir -p
-chmod
+ssh-keygen -t ed25519 -C "gh-actions-tehnoday" -f gh_actions_tehnoday -N ""
+mkdir -p ~/.ssh
+chmod 700 ~/.ssh
+nano ~/.ssh/authorized_keys
+chmod 600 ~/.ssh/authorized_keys
+base64 -w 0 /Путь где лежит ваша папка с ключами/gh_actions_tehnoday > key.b64
+cat key.b64
 ls
 pwd
-nano
+cd
 ```
+
+Название ключей в GitHub Secrets
+* DEPLOY_SSH_KEY_B64
+* DEPLOY_HOST
+* DEPLOY_USER
+* DEPLOY_PORT
+* DEPLOY_PATH
 
 В репозитории используется пример конфигурации файла `deploy.yml`.
 
