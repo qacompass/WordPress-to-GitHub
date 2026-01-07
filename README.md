@@ -58,8 +58,8 @@
 
 **Как перевести WordPress-сайт на GitHub шаг №1 — зачем и с чего начать**
 
-- [Видео на YouTube]()
-- [Видео на RuTube]()
+- [Видео на YouTube](https://youtu.be/aQwL2KePbvY)
+- [Видео на RuTube](https://rutube.ru/video/0ebfc7b3217ae7d3ee1f6aa9b4d12bac/)
 
 Вводный урок. Разбираем, **зачем WordPress-сайту нужен GitHub**, какие проблемы он решает и почему разработка без системы контроля версий почти всегда приводит к ошибкам.
 
@@ -69,8 +69,8 @@
 
 **Как перевести WordPress-сайт на GitHub шаг №2 — OpenServer: локальный запуск**
 
-- [Видео на YouTube]()
-- [Видео на RuTube]()
+- [Видео на YouTube](https://youtu.be/6hrtb-FQUsc)
+- [Видео на RuTube](https://rutube.ru/video/2286c672c9d1ecef91eb6d46db217cbb/)
 
 В этом шаге показан **локальный запуск готового WordPress-сайта** на OpenServer с использованием существующих файлов и базы данных.
 
@@ -87,8 +87,8 @@
 
 **Как перевести WordPress-сайт на GitHub шаг №3 — GitHub: репозиторий и инициализация Git**
 
-- [Видео на YouTube]()
-- [Видео на RuTube]()
+- [Видео на YouTube](https://youtu.be/iJ1mcglKNuI)
+- [Видео на RuTube](https://rutube.ru/video/6a5d168d4810ebb8b6589c8ae1a06bd1/)
 
 Создание репозитория на GitHub, инициализация Git в локальном проекте и связь WordPress-сайта с удалённым репозиторием.
 
@@ -109,8 +109,8 @@ git push -u origin main
 
 **Как перевести WordPress-сайт на GitHub шаг №4 — Git: ветки, merge и загрузка на хостинг**
 
-- [Видео на YouTube]()
-- [Видео на RuTube]()
+- [Видео на YouTube](https://youtu.be/24JFMUtAyi4)
+- [Видео на RuTube](https://rutube.ru/video/a6c23af4e740e9d35c1be2758e9925ae/)
 
 Практическая работа с Git:
 
@@ -135,8 +135,8 @@ git push
 
 **Как перевести WordPress-сайт на GitHub — шаг №5: автоматический деплой через GitHub Actions (SSH)**
 
-- [Видео на YouTube]()
-- [Видео на RuTube]()
+- [Видео на YouTube](https://youtu.be/_serv57B3QE)
+- [Видео на RuTube](https://rutube.ru/video/4956b20ea1e7695a71e4851c5e8a125a/)
 
 Заключительный урок курса. Настройка **автоматического деплоя WordPress-сайта** из приватного GitHub-репозитория на хостинг через **GitHub Actions и SSH**.
 
